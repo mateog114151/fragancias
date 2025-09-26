@@ -1,0 +1,68 @@
+3:51:39 p. m.  [main] 	Initializing Control Panel
+3:51:39 p. m.  [main] 	Windows Version:  Home  64-bit
+3:51:39 p. m.  [main] 	XAMPP Version: 8.2.0
+3:51:39 p. m.  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+3:51:39 p. m.  [main] 	You are not running with administrator rights! This will work for
+3:51:39 p. m.  [main] 	most application stuff but whenever you do something with services
+3:51:39 p. m.  [main] 	there will be a security dialogue or things will break! So think 
+3:51:39 p. m.  [main] 	about running this application with administrator rights!
+3:51:39 p. m.  [main] 	XAMPP Installation Directory: "c:\xampp\"
+3:51:39 p. m.  [main] 	Checking for prerequisites
+3:51:45 p. m.  [main] 	All prerequisites found
+3:51:45 p. m.  [main] 	Initializing Modules
+3:51:45 p. m.  [main] 	Starting Check-Timer
+3:51:45 p. m.  [main] 	Control Panel Ready
+3:51:55 p. m.  [Apache] 	Attempting to start Apache app...
+3:51:55 p. m.  [Apache] 	Status change detected: running
+3:51:59 p. m.  [mysql] 	Attempting to start MySQL app...
+3:51:59 p. m.  [mysql] 	Status change detected: running
+5:37:18 p. m.  [main] 	Deinitializing Modules
+5:37:18 p. m.  [main] 	Deinitializing Control Panel
+
+2:42:34 p. m.  [main] 	Initializing Control Panel
+2:42:34 p. m.  [main] 	Windows Version:  Home  64-bit
+2:42:34 p. m.  [main] 	XAMPP Version: 8.2.0
+2:42:34 p. m.  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+2:42:34 p. m.  [main] 	You are not running with administrator rights! This will work for
+2:42:34 p. m.  [main] 	most application stuff but whenever you do something with services
+2:42:34 p. m.  [main] 	there will be a security dialogue or things will break! So think 
+2:42:34 p. m.  [main] 	about running this application with administrator rights!
+2:42:34 p. m.  [main] 	XAMPP Installation Directory: "c:\xampp\"
+2:42:34 p. m.  [main] 	Checking for prerequisites
+2:42:34 p. m.  [main] 	All prerequisites found
+2:42:34 p. m.  [main] 	Initializing Modules
+2:42:34 p. m.  [main] 	Starting Check-Timer
+2:42:34 p. m.  [main] 	Control Panel Ready
+2:43:12 p. m.  [Apache] 	Attempting to start Apache app...
+2:43:12 p. m.  [Apache] 	Status change detected: running
+2:43:13 p. m.  [mysql] 	Attempting to start MySQL app...
+2:43:13 p. m.  [mysql] 	Status change detected: running
+5:39:19 p. m.  [main] 	Deinitializing Modules
+5:39:19 p. m.  [main] 	Deinitializing Control Panel
+
+8:29:03 a. m.  [main] 	Initializing Control Panel
+8:29:03 a. m.  [main] 	Windows Version:  Home  64-bit
+8:29:03 a. m.  [main] 	XAMPP Version: 8.2.0
+8:29:03 a. m.  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+8:29:03 a. m.  [main] 	You are not running with administrator rights! This will work for
+8:29:03 a. m.  [main] 	most application stuff but whenever you do something with services
+8:29:03 a. m.  [main] 	there will be a security dialogue or things will break! So think 
+8:29:03 a. m.  [main] 	about running this application with administrator rights!
+8:29:03 a. m.  [main] 	XAMPP Installation Directory: "c:\xampp\"
+8:29:03 a. m.  [main] 	Checking for prerequisites
+8:29:06 a. m.  [main] 	All prerequisites found
+8:29:06 a. m.  [main] 	Initializing Modules
+8:29:06 a. m.  [main] 	Starting Check-Timer
+8:29:06 a. m.  [main] 	Control Panel Ready
+8:29:10 a. m.  [Apache] 	Attempting to start Apache app...
+8:29:11 a. m.  [Apache] 	Status change detected: running
+8:29:11 a. m.  [mysql] 	Attempting to start MySQL app...
+8:29:12 a. m.  [mysql] 	Status change detected: running
+8:59:53 a. m.  [Apache] 	Attempting to stop Apache (PID: 16488)
+8:59:53 a. m.  [Apache] 	Attempting to stop Apache (PID: 12480)
+8:59:53 a. m.  [Apache] 	Status change detected: stopped
+8:59:53 a. m.  [mysql] 	Attempting to stop MySQL app...
+8:59:54 a. m.  [mysql] 	Status change detected: stopped
+9:00:11 a. m.  [main] 	Deinitializing Modules
+9:00:11 a. m.  [main] 	Deinitializing Control Panel
+
